@@ -1178,7 +1178,7 @@
 	</object>
 	<object class="AutomationPoint" id="{2fdf82d1-356c-4bf6-9c4c-2da18150c9c2}">
 		<property name="position">
-			<value>1</value>
+			<value>0.5</value>
 		</property>
 		<property name="value">
 			<value>-2</value>
