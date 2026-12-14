@@ -489,7 +489,7 @@
 			<value>308.97000000000003</value>
 		</property>
 		<property name="length">
-			<value>22.105593804800122</value>
+			<value>22.06448979591832</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{ba4e2c8f-e219-4e41-8434-206b92f85b47}</destination>
@@ -526,7 +526,7 @@
 			<value>308.97000000000003</value>
 		</property>
 		<property name="length">
-			<value>22.105593804800179</value>
+			<value>22.064489795918377</value>
 		</property>
 		<property name="quantizationInterval">
 			<value>8</value>
